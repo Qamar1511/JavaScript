@@ -1,0 +1,2 @@
+// Operator Precedence kya hota hai?
+// Jab ek expression mein multiple operators hote hain, toh JavaScript decide karta hai ki sabse pehle kaunsa operation perform hoga. Isi priority ko Operator Precedence kehte hain.
