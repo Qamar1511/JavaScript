@@ -213,7 +213,7 @@ Number.isNaN()	    Bina conversion ke actual NaN check karta hai
   let a = "25";
 let b = "";
 
-console.log(a + b);//25+0=25
+console.log(a + b);//"25" + "" → "25"
 console.log(Number(a) + Number(b));//25+0=25
 console.log(parseInt(b));//NaN
 console.log(isNaN(b));//false
